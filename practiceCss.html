@@ -1,0 +1,69 @@
+<!--
+
+Mini Practice Exercise
+
+Try building this simple exercise in a blank HTML/CSS file 
+
+The HTML
+
+html
+<div class="practice-card">
+  <h2>CSS Typography & Box Model</h2>
+  <p>Practice changing fonts, text alignment, and spacing around this box.</p>
+</div>
+Use code with caution.
+
+Your CSS Tasks
+
+1. Font Properties
+	• Change the font-family of the whole card (e.g., use 'Segoe UI', Arial, or sans-serif).
+	• Set font-size font color and font-weight: bold on the h2 element.
+	• Change line-height on the <p> tag to 1.6.
+	• h2: : Use text-transform: uppercase on the h2 and text-align: center.
+2. Text Properties
+	
+	• Add box -shadow to the h2.
+3. Box Model Properties
+	• Give .practice-card a width: 300px.
+	• Add padding: 20px inside the box so the text doesn't touch the edges.
+	• Add a border: 2px solid #333 and set border-radius: 8px.
+	• Add margin: 40px auto to center the card on the page.
+	• Experiment with box-sizing: border-box to see how padding affects the total width.
+
+-->
+
+<html>
+    <head>
+        <style>
+            .practice-card{
+                font-family: Arial;
+                width:300px;
+                padding:20px;
+                border:2px solid #333;
+                border-radius: 8px;
+                margin:40px 850px  ;
+                text-align: center;
+
+            }
+            h2{
+                font-size: 2.25rem;
+                color:red;
+                font-weight: 900;
+                text-transform: uppercase;
+                text-align: center;
+                border:2ox solid black;
+                box-shadow: 10px 10px 100px green;;
+            }
+            p{
+                line-height: 1.6;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class="practice-card">
+            <h2>CSS Typography & Box Model</h2>
+            <p>Practice changing fonts, text alignment, and spacing around this box.</p>
+        </div>
+    </body>
+</html>
